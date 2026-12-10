@@ -8,6 +8,28 @@ Este repositório documenta os conceitos fundamentais, a arquitetura de execuç�
 
 ---
 
+## Observações sobre o Desenvolvimento
+
+Este projeto foi desenvolvido com base nos conhecimentos adquiridos durante o curso de Cibersegurança da DIO, por meio de aulas, materiais de apoio e pesquisas complementares.
+
+Devido à falta de acesso a um computador durante o período de realização do desafio, não foi possível executar os testes práticos em laboratório. Por esse motivo, os exemplos de comandos e cenários apresentados neste repositório possuem caráter ilustrativo e educacional, não representando testes efetivamente executados.
+
+Apesar dessa limitação, foi possível aprofundar os conhecimentos sobre:
+
+- O funcionamento dos ataques Brute Force e Password Spraying.
+- A ferramenta Medusa e suas principais funcionalidades.
+- Os protocolos FTP, SMB e HTTP.
+- Os riscos relacionados a senhas fracas e reutilizadas.
+- As principais medidas de proteção contra ataques de força bruta.
+
+### Aprendizados e Conclusão
+
+A realização deste desafio contribuiu para ampliar minha compreensão sobre segurança da informação e sobre a importância da proteção de credenciais em sistemas e aplicações.
+
+Também foi possível compreender como ferramentas utilizadas em testes de segurança podem auxiliar na identificação de vulnerabilidades, desde que utilizadas em ambientes controlados e com autorização.
+
+Este projeto representa meu primeiro contato com a documentação de um desafio prático na área de Cibersegurança e servirá como base para aprofundar meus conhecimentos e realizar experimentos em laboratório futuramente.
+
 ##  Objetivos de Aprendizagem
 - Compreender o funcionamento técnico de ataques de força bruta em diferentes protocolos (**FTP**, **HTTP/Web** e **SMB**).
 - Entender a sintaxe e o paralelismo da ferramenta **Medusa** em auditorias de segurança controladas.
