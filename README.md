@@ -1,7 +1,7 @@
 # desafio-brute-force-medusa
-# 🛡️ Estudo Técnico: Ataques de Força Bruta com Medusa e Estratégias de Mitigação
+#  Estudo Técnico: Ataques de Força Bruta com Medusa e Estratégias de Mitigação
 
-## 📌 Visão Geral do Projeto
+##  Visão Geral do Projeto
 Este repositório documenta os conceitos fundamentais, a arquitetura de execução e as medidas defensivas relacionadas a ataques de força bruta (*Brute Force*) e *Password Spraying* em serviços de rede e aplicações web, utilizando a lógica da ferramenta **Medusa** em conjunto com cenários clássicos de laboratório (**Kali Linux**, **Metasploitable 2** e **DVWA**).
 
 > **Nota de Adaptação:** Conforme previsto nas diretrizes de flexibilidade do desafio, este projeto foi estruturado como uma documentação técnica detalhada, reunindo exemplos comentados de comandos, modelos de *wordlists*, análise de comportamento dos protocolos e recomendações práticas de defesa.
